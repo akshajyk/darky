@@ -327,8 +327,8 @@ startScreen.addEventListener('click', async () => {
   }, 500);
 
   const bioMessages = [
-    "Football passion, music obsession",
-    "Pet kitties suck titties"
+    "𝗣𝗲𝘁 𝗸𝗶𝘁𝘁𝗶𝗲𝘀 𝘀𝘂𝗰𝗸 𝘁𝗶𝘁𝘁𝗶𝗲𝘀",
+    "𝗙𝗼𝗼𝘁𝗯𝗮𝗹𝗹 𝗽𝗮𝘀𝘀𝗶𝗼𝗻, 𝗺𝘂𝘀𝗶𝗰 𝗼𝗯𝘀𝗲𝘀𝘀𝗶𝗼𝗻"
   ];
   let bioText = '';
   let bioIndex = 0;
